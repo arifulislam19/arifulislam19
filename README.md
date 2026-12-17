@@ -29,4 +29,4 @@ Project case studies and dashboards (built with anonymised or public data) are o
 
 ## 🤝 Connect
 
-[LinkedIn](https://www.linkedin.com/in/arifulislamitk)
+[LinkedIn](https://www.linkedin.com/in/arifulislamitk) · [YouTube: Ariful Analytics](https://www.youtube.com/@arifulanalytics)
